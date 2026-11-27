@@ -60,7 +60,7 @@ import './App.css'
 
 const TOKEN_KEY = 'carbontrace.access_token'
 const SCOPE_COLORS = ['#3ddc97', '#7cc6ff', '#8b5cf6']
-const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL ?? 'http://localhost:8000/api/v1').replace(/\/api\/v1\/?$/, '')
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL ?? 'http://127.0.0.1:8000/api/v1').replace(/\/api\/v1\/?$/, '')
 const ACTIVITY_OPTIONS = [
   { value: 'electricity', scope: 2, method: 'location_based', units: ['kWh', 'MWh'] },
   { value: 'natural_gas', scope: 1, method: 'direct_combustion', units: ['kWh', 'MWh', 'therm', 'm3'] },

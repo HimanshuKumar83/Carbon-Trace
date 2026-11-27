@@ -1,0 +1,17 @@
+activity_category,activity_date,quantity,unit,country_code
+electricity,2026-01-10,18500,kWh,IN
+diesel,2026-01-14,450,L,IN
+natural_gas,2026-01-18,3200,kWh,IN
+business_travel,2026-01-22,1250,km,IN
+purchased_goods_services,2026-01-28,850,kg,IN
+electricity,2026-02-05,19200,kWh,IN
+diesel,2026-02-12,520,L,IN
+natural_gas,2026-02-18,2900,kWh,IN
+business_travel,2026-02-23,2400,km,IN
+purchased_goods_services,2026-02-27,920,kg,IN
+electricity,2026-03-08,21000,kWh,IN
+diesel,2026-03-15,480,L,IN
+natural_gas,2026-03-20,3100,kWh,IN
+business_travel,2026-03-25,1800,km,IN
+purchased_goods_services,2026-03-29,1100,kg,IN
+

@@ -1,0 +1,14 @@
+MYCO Decarbonization Policy & Operational Guidelines (2026)
+
+1. Emissions Targets:
+MYCO aims to reduce overall corporate greenhouse gas emissions by 35% across Scope 1 and Scope 2 by 2028, with net-zero target aligned for 2040 under SBTi guidance.
+
+2. Electricity Management:
+Purchased electricity is our largest Scope 2 contributor. Facilities in India must procure at least 40% of electricity via Open Access solar power or Green Energy Tariffs by Q4 2026.
+
+3. Stationary & Mobile Combustion:
+Diesel consumption in backup generators must be tracked weekly. Routine testing must not exceed 2 hours per month per generator.
+
+4. Business Travel & Supply Chain:
+Air travel should be minimized in favor of virtual conferences. Economy class is mandatory for flights under 6 hours to minimize passenger-kilometer emissions. Preference is given to suppliers with audited ISO 14064 carbon disclosures.
+
